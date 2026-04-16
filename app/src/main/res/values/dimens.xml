@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Symmetric inset shrinks how large the logo draws inside the splash icon mask. Increase if still clipped; decrease if too small. -->
+    <dimen name="splash_logo_inset">16dp</dimen>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_background">#F7FBFE</color>
+    <!-- Adaptive launcher icon background — matches the app's light background -->
+    <color name="ic_launcher_background">#F7FBFE</color>
+</resources>

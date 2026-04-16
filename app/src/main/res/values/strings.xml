@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ── App ──────────────────────────────────────────────────────────────── -->
+    <string name="app_name">Habit Tracker</string>
+
+    <!-- ── HabitsScreen ─────────────────────────────────────────────────────── -->
+    <string name="screen_title">✨ My Habits</string>
+    <string name="screen_subtitle">Building healthy habits, one day at a time!</string>
+    <string name="fab_add_habit">Add Habit</string>
+    <string name="fab_add_habit_description">Add habit</string>
+    <!-- %1$d = number of completed habits -->
+    <string name="completed_today_header">Completed today (%1$d)</string>
+    <string name="collapse_completed">Collapse completed</string>
+    <string name="expand_completed">Expand completed</string>
+    <string name="empty_state_emoji">🌱</string>
+    <string name="empty_state_title">Start Your Journey!</string>
+    <string name="empty_state_body">Tap \"Add Habit\" to begin building amazing routines.</string>
+
+    <!-- ── HabitCard ─────────────────────────────────────────────────────────── -->
+    <!-- %1$s = habit name -->
+    <string name="edit_habit_description">Edit %1$s</string>
+    <string name="delete_habit_description">Delete %1$s</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="streak_description">Streak</string>
+    <!-- %1$d = streak count -->
+    <string name="day_streak">%1$d day streak</string>
+    <string name="mark_complete">Mark complete</string>
+    <string name="mark_incomplete">Mark incomplete</string>
+
+    <!-- ── StatsSection ──────────────────────────────────────────────────────── -->
+    <string name="stat_habits">Habits</string>
+    <string name="stat_completed">Completed</string>
+    <string name="stat_streak">Streak</string>
+    <string name="all_done_message">All done! You\'re amazing! 🎉</string>
+
+    <!-- ── Add / Edit habit bottom sheets ───────────────────────────────────── -->
+    <string name="add_habit_title">New Habit</string>
+    <string name="edit_habit_title">Edit Habit</string>
+    <string name="habit_name_label">Habit name</string>
+    <string name="habit_name_placeholder">e.g. Morning Run</string>
+    <string name="dismiss_keyboard">Dismiss keyboard</string>
+    <string name="choose_icon">Choose an icon</string>
+    <!-- %1$s = currently selected emoji -->
+    <string name="selected_icon">Selected icon: %1$s</string>
+    <string name="select_emoji">Select emoji</string>
+    <string name="choose_color">Choose a color</string>
+    <string name="add_habit_button">Add Habit</string>
+    <string name="save_changes_button">Save Changes</string>
+    <string name="custom_icon_dialog_title">Custom icon</string>
+    <string name="emoji_label">Emoji</string>
+    <string name="emoji_placeholder">Type or paste an emoji</string>
+    <string name="emoji_picker_custom">Custom</string>
+    <string name="emoji_hint">Enter a single emoji character</string>
+    <string name="cancel">Cancel</string>
+    <string name="done">Done</string>
+
+</resources>

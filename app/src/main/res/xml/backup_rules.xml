@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Cloud backup rules (API 23–30).
+    Excludes the Room database from Google cloud backup.
+
+    Rationale: Room schema versions can evolve across app updates. Restoring
+    an old database snapshot onto a newer schema can cause runtime crashes.
+    Users should start fresh on a new install rather than risk a corrupt
+    restore. Device-to-device transfer is handled separately in
+    data_extraction_rules.xml (API 31+).
+-->
+<full-backup-content>
+    <exclude domain="database" path="habit_tracker_db" />
+    <exclude domain="database" path="habit_tracker_db-shm" />
+    <exclude domain="database" path="habit_tracker_db-wal" />
+</full-backup-content>

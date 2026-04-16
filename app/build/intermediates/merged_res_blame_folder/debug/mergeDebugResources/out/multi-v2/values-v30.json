@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.habittracker.app-mergeDebugResources-54:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/Users/harryclemente/.gradle/caches/9.4.1/transforms/0cec1dfac0fd4e47ecee468b2a5ae75c/transformed/material3-release/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

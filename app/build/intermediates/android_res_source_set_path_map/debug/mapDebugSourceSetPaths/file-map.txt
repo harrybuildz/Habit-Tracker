@@ -1,0 +1,7 @@
+com.habittracker.app-pngs-0 /Users/harryclemente/dev/android/habittracker/app/build/generated/res/pngs/debug
+com.habittracker.app-updated_navigation_xml-1 /Users/harryclemente/dev/android/habittracker/app/build/generated/updated_navigation_xml/debug
+com.habittracker.app-packageDebugResources-2 /Users/harryclemente/dev/android/habittracker/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.habittracker.app-packageDebugResources-3 /Users/harryclemente/dev/android/habittracker/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.habittracker.app-debug-4 /Users/harryclemente/dev/android/habittracker/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.habittracker.app-debug-5 /Users/harryclemente/dev/android/habittracker/app/src/debug/res
+com.habittracker.app-main-6 /Users/harryclemente/dev/android/habittracker/app/src/main/res

@@ -1,0 +1,166 @@
+[
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/drawable_ic_hiking.xml.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/drawable/ic_hiking.xml"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/drawable_ht_logo_transparent.png.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/drawable/ht_logo_transparent.png"
+    },
+    {
+        "merged": "com.habittracker.app-debug-56:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.habittracker.app-main-58:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/drawable_ic_studying.xml.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/drawable/ic_studying.xml"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/drawable_habit_water_drop.xml.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/drawable/habit_water_drop.xml"
+    },
+    {
+        "merged": "com.habittracker.app-debug-56:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.habittracker.app-main-58:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/drawable_habit_chart_progress.xml.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/drawable/habit_chart_progress.xml"
+    },
+    {
+        "merged": "com.habittracker.app-debug-56:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.habittracker.app-main-58:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.habittracker.app-debug-56:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.habittracker.app-main-58:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.habittracker.app-debug-56:/drawable_home_screen_icon.png.flat",
+        "source": "com.habittracker.app-main-58:/drawable/home_screen_icon.png"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/drawable_ic_meditating.xml.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/drawable/ic_meditating.xml"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/drawable_habit_check_circle.xml.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/drawable/habit_check_circle.xml"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/drawable_habit_calendar_check.xml.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/drawable/habit_calendar_check.xml"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/drawable_habit_dumbbell_workout.xml.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/drawable/habit_dumbbell_workout.xml"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.habittracker.app-debug-56:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.habittracker.app-main-58:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.habittracker.app-debug-56:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.habittracker.app-main-58:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.habittracker.app-debug-56:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.habittracker.app-main-58:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.habittracker.app-debug-56:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.habittracker.app-main-58:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.habittracker.app-debug-56:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.habittracker.app-main-58:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/drawable_splash_logo.xml.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/drawable/splash_logo.xml"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/drawable_ic_relaxing.xml.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/drawable/ic_relaxing.xml"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/drawable_habit_target_goal.xml.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/drawable/habit_target_goal.xml"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/drawable_habit_tracker_logo.png.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/drawable/habit_tracker_logo.png"
+    },
+    {
+        "merged": "com.habittracker.app-debug-56:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.habittracker.app-main-58:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/drawable_ic_coding.xml.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/drawable/ic_coding.xml"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/drawable_habit_moon_sleep.xml.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/drawable/habit_moon_sleep.xml"
+    },
+    {
+        "merged": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-debug-56:/drawable_habit_flame_streak.xml.flat",
+        "source": "/Users/harryclemente/.gradle/daemon/9.4.1/com.habittracker.app-main-58:/drawable/habit_flame_streak.xml"
+    },
+    {
+        "merged": "com.habittracker.app-debug-56:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.habittracker.app-main-58:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.habittracker.app-debug-56:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.habittracker.app-main-58:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    }
+]

@@ -1,0 +1,29 @@
+# ── Build outputs ─────────────────────────────────────────────────────────────
+.gradle/
+build/
+app/build/
+captures/
+*.apk
+*.aab
+*.ap_
+
+# ── Android Studio / IDE ──────────────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+local.properties
+.DS_Store
+
+# ── Signing & secrets ─────────────────────────────────────────────────────────
+# Never commit keystores or signing credentials — use environment variables
+# or a secrets manager in CI instead.
+*.jks
+*.keystore
+*.p12
+*.pfx
+signing.properties
+keystore.properties
+
+# ── Kotlin / kapt generated sources ───────────────────────────────────────────
+app/src/main/java/**/generated/
